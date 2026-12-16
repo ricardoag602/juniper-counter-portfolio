@@ -1,6 +1,6 @@
 # Checkout and payments
 
-Juniper supports cash checkout and a simulated card flow for demonstrations. The application also includes a Stripe Terminal and Stripe Connect test-mode adapter for card-present payments. The walkthrough below runs entirely in the simulator.
+Here’s how I set up checkout. Juniper can take cash or run through a card sale in the simulator. I also built a test-mode connection to Stripe Terminal and Stripe Connect for in-person card payments. The **$5.73** sale below is from the simulator.
 
 ## A simulated card sale
 
@@ -16,7 +16,7 @@ Juniper supports cash checkout and a simulated card flow for demonstrations. The
 
 ## What happens when the response is lost
 
-The hub keeps the payment attempt and its status. If the register loses the response, the originating terminal can resume the saved attempt and check its result before starting another charge. In Stripe test mode, the hub retrieves the original PaymentIntent to verify the provider result before posting a paid receipt. Retrying the same request can recover the saved result without creating a second receipt. A refund is recorded separately and keeps the original receipt available for review.
+Say the guest taps their card and the register loses its connection before it shows the result. The cashier can reopen the same payment on that register because the hub saved the attempt. In Stripe test mode, the hub checks the original PaymentIntent with Stripe before it posts a paid receipt. Retrying the same request can bring back the saved result without creating a second receipt. If a manager issues a refund later, it gets its own record and the original receipt stays available.
 
 ```mermaid
 sequenceDiagram

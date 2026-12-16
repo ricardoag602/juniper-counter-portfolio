@@ -1,20 +1,20 @@
 # Juniper Counter
 
-Juniper Counter is a touch-first point-of-sale and restaurant operations prototype. It connects the register, host desk, kitchen, and manager tools so staff can move an order from checkout to prep and account for it at the end of a shift.
+I built Juniper Counter around a restaurant’s day, from ringing up the first order to counting the drawer at close. It’s a touchscreen POS and restaurant platform that connects the register, host desk, kitchen, and manager tools.
 
 ![Juniper Counter touchscreen register with a photo menu, held orders, and the current cart](screenshots/01-register.png)
 
-The screenshots are from the working **Copper Lantern Kitchen** showcase, which uses fictional staff, menu items, and orders across two locations. The card reader and printer are simulated in this demo.
+Start with the **$5.73 order for fries and a soda**. You can follow it from the register to the guest display, then see the same order on the receipt and in the kitchen queue. I captured these screens in the **Copper Lantern Kitchen** demo, which has two fictional locations and simulates the card reader and printer.
 
 | What I built | Where to see it |
 | --- | --- |
-| A touchscreen register, floor service, and a shared kitchen queue | [Restaurant walkthrough](docs/walkthrough.md) |
-| Card checkout with a customer display, recoverable payment attempts, and saved receipts | [Payment flow](docs/payments.md) |
-| A shared Rust service and SQLite store for paired terminals, with location and role controls | [Architecture and data](docs/architecture.md) |
-| Manager tools for inventory, workforce scheduling, and cash closeout | [Manager workflows](docs/walkthrough.md#review-the-shift-and-manage-the-restaurant) |
+| Ring up an order, seat a table, and send food to the kitchen | [Restaurant walkthrough](docs/walkthrough.md) |
+| Take a test card payment, pull up the receipt, and recover an interrupted checkout | [Payment flow](docs/payments.md) |
+| Pair terminals and see how the hub shares orders and checks staff access | [Architecture and data](docs/architecture.md) |
+| Track stock, schedule staff, and see whether a drawer came up short | [Manager workflows](docs/walkthrough.md#review-the-shift-and-manage-the-restaurant) |
 
-## Implementation
+## How I built it
 
-I built the touch interface in **React and TypeScript** and the restaurant service in **Rust with Axum and SQLite**. Windows and Android terminal shells run the shared interface. One local hub per store coordinates changes between paired devices and owns authoritative totals, payments, and records.
+I used **React and TypeScript** for the touchscreen app and **Rust, Axum, and SQLite** for the store hub. Windows and Android terminals run the same interface. Each store has one hub that calculates totals, saves payments and orders, and keeps the paired terminals up to date.
 
-The project includes automated regression checks for checkout and refunds, duplicate requests, permissions, closeout, table service, printer failures, and backup and restore. The portfolio shows the product and its design. The application source is private.
+I added automated checks for the things I wanted to be able to trust during a shift. They cover checkout and refunds, duplicate requests, staff permissions, table service, drawer closeout, printer failures, and restoring a backup. This repo is a walkthrough of the project. The application source is private.

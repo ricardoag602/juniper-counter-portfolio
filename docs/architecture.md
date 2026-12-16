@@ -1,6 +1,6 @@
 # Architecture and data
 
-The React and TypeScript interface runs in the browser and in Windows and Android terminal shells. Each terminal talks to the Rust and Axum hub over the restaurant's local network. The hub validates staff and device permissions, applies restaurant rules, and owns every authoritative write to SQLite.
+I wanted a cashier and a kitchen worker to see the same order even when they’re on different devices. The React and TypeScript app runs in the browser or in a Windows or Android terminal shell, and each one talks to the same Rust and Axum hub over the restaurant’s local network. The hub checks what the staff member and device are allowed to do, applies the store’s rules, and saves the result in SQLite.
 
 ```mermaid
 flowchart LR

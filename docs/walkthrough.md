@@ -1,6 +1,6 @@
 # Restaurant walkthrough
 
-These screens come from the Copper Lantern Kitchen showcase. Each station shows the controls for its staff role, while the register and kitchen share the same location's data.
+Here’s what a shift looks like at Copper Lantern Kitchen, the fictional restaurant I set up for the demo. The cashier, host, and kitchen each get the controls they need for their job, and they’re all working with the same orders at that location.
 
 ## Take an order at the register
 
@@ -10,19 +10,19 @@ These screens come from the Copper Lantern Kitchen showcase. Each station shows 
 
 ## Seat guests and run table service
 
-The host desk records walk-ins and reservations and tracks the floor. Servers can add shared or seat-specific items, fire courses as guests are ready, then split the bill by item or amount before collecting payment.
+At the host desk, you can add a walk-in, find a reservation, and see which tables are ready to seat. Once guests are seated, the server can put dishes on a seat or share them across the table, send courses as guests are ready, and split the bill by item or amount.
 
 ![Host desk with the dining room floor, table status, and guest queue](../screenshots/02-host-desk.png)
 
 ## Prepare and hand off the food
 
-The kitchen display shows open tickets, including quantities, modifiers, and prep notes where present. Kitchen staff start prep and mark items or tickets ready. The expo and runner views help staff see when orders are ready to hand off. During table service, servers can send courses before the bill is paid. Look for **#1713** in the kitchen queue below. It matches the receipt in the payment walkthrough.
+Look for **#1713** in the kitchen queue below. Those are the same fries and soda from the register and the receipt. The kitchen can see quantities, modifiers, and prep notes on each ticket, then start prep and mark it ready. Expo and runners can see what’s ready to go out. For table service, the server can send courses to the kitchen while the bill is still open.
 
 ![Kitchen display showing open restaurant tickets and preparation actions](../screenshots/06-kitchen.png)
 
 ## Review the shift and manage the restaurant
 
-The owner overview shows sales and drawer discrepancies by location and business day. Managers can review the cash ledger, update menu items and ingredient counts, and handle employee time and scheduling. Completed receipts keep their original prices when the menu changes.
+At close, a manager can see how the day went and open the cash ledger if a drawer is off. That same workspace is where managers can update the menu, count ingredients, and review staff time and schedules. If a price changes tomorrow, yesterday’s receipt still shows what the guest paid.
 
 ![Owner overview with sales reporting for the fictional restaurant](../screenshots/07-owner-overview.png)
 
